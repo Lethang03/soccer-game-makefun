@@ -1,3 +1,15 @@
+// Ember Cup — a five-a-side soccer game for the make.fun soccer bounty.
+//
+// Two teams share one pitch: Ember attack one end, Azure the other, and the side
+// that puts the ball in the opposing net more often takes the cup. A full match
+// runs two halves with a break in between, a running clock, and a whistle at the
+// end, so a game always reaches a result instead of drifting on.
+//
+// This file is the entrypoint. It gathers the playable game and the match
+// screenshots sitting next to it and passes them along to the kit, which writes
+// out the dossier the judges read. The game itself lives in game/, and this
+// file does not play it — it only hands the whole package over.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
